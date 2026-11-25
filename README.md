@@ -6,7 +6,7 @@
 I'm an <strong>Information Systems student</strong> and a <strong>Software Developer</strong>.  
 I primarily work in <strong>Web Development</strong> — Frontend, Backend, Databases, and UI Design.  
 I also have experience in <strong>AI Automation</strong> through recent projects.  
-I've built several projects as a Freelancer. My latest completed project was <a href="https://unctusacabamentos.com.br/">Unctus Acabamentos</a>.  
+I've built several projects as a Freelancer. My latest completed project was <a href="https://kaizenbusiness.online/">Kaizen Business</a>.  
 
 ### Tools & Technologies
 
