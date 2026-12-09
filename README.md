@@ -1,6 +1,6 @@
 <h3>
   Hi, I'm Ângelo!
-  <img src="https://media4.giphy.com/media/v1.Y2lkPTc5MGI3NjExYnpiY3ZpYTJtbGl4NW91Y3RtOHJ5bjI3MWEwZWpkYXBobjAwZmZodSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9cw/SaSAUwiGPsPtswfPRk/giphy.gif" width="30" align="middle" alt="Waving mascot" style="vertical-align: middle;" />
+  <img src="https://media4.giphy.com/media/v1.Y2lkPTc5MGI3NjExdXE3MGtldWt1amxzcTF2ZGJpNDJyb3UxYzhseW4yYzg3Nmdhd2FzNSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9cw/Ttozxmsw3F8XtsQg6q/giphy.gif" width="50" align="middle" alt="Waving mascot" style="vertical-align: middle;" />
 </h3>
 
 I'm an <strong>Information Systems student</strong> and a <strong>Software Developer</strong>.  
